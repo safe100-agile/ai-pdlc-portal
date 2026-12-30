@@ -1,0 +1,7 @@
+.env
+secrets.toml
+__pycache__/
+*.db
+audit_log.jsonl
+claude-results*.json
+*Answer Key.md
